@@ -1,0 +1,90 @@
+body {
+            background-image: url(login_bg.jpg);
+            background-repeat: no-repeat;
+            background-size: 100%;
+            /* font-family: 'Asta Sans'; */
+        }
+
+        .login-content {
+            width: 40%;
+            height: 800px;
+            margin: auto;
+            margin-top: 176px;
+            background-color: #F7F1F1;
+            /* background-image: url(login-page.png);
+            background-size: 100%;
+            background-repeat: no-repeat; */
+            border-radius: 20px;
+            padding: 2%;
+        }
+        #user-name{
+            margin: 5%;
+            width: 80%;
+            height: 44px;
+            margin-top: 10%;
+            margin-left: 10%;
+            padding-left: 50px;
+            border: none;
+            outline: 1px solid red;
+            font-size: 0.9em;
+        }
+        #password{
+            margin: 5%;
+            width: 80%;
+            height: 44px;
+            margin-top: 0;
+            padding-left: 50px;
+            border: none;
+            outline: 1px solid red;
+            margin-left: 10%;
+        }
+        .topic {
+            color: red;
+            margin: auto;
+            /* margin-top: 16%; */
+            width: 74%;
+            top: 25px;
+            left: 0px;
+        }
+        .user-img{
+            position: absolute;
+            top:41.6%;
+            left: 36.2%;
+        }
+        .user{
+            position: absolute;
+            top:48.6%;
+            left: 36.2%;
+        }
+        .user-image{
+            position: absolute;
+            top:55.6%;
+            left: 36.2%;
+        }
+        .password{
+            position: absolute;
+            top: 63%;
+            left: 35.9%;
+        }
+        .forget{
+            width: 90%;
+            margin-left:10%;
+        }
+        .account{
+            margin-left: 10%;
+        }
+        #submit{
+            width: 50%;
+            margin-left: 23%;
+            background-color: #F7F1F1;
+            height: 50px;
+            color:red;
+            font-size: 1.7em;
+            cursor: pointer;
+            border: 2px solid red;
+            border-radius: 40px;
+        }
+        a{
+            text-decoration: none;
+            color: red;
+        }

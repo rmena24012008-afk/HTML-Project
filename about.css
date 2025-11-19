@@ -1,0 +1,65 @@
+.about-us {
+    width: 90%;
+    margin: 5%;
+    height: auto;
+    
+}
+
+h1 {
+    color: red;
+    margin-bottom: 1%;
+    font-size: 2.4em;
+}
+
+p {
+    color: rgb(85, 85, 85);
+    font-size: 1.4em;
+    margin-bottom: 3%;
+}
+
+.sub-img {
+    width: 29%;
+    height: 89%;
+}
+.comic{
+    height:400px;
+}
+.section-s{
+    width: 100%;
+    height: auto;
+    padding-bottom: 3%;
+    box-shadow: none;
+}
+
+.story{
+    /* float: left; */
+    margin-left: 13%;
+    width: 70%;
+    box-shadow: none;
+    text-align: justify;
+    height: auto;
+}
+
+.image {
+    /* float: right; */
+    margin-left: 33%;
+    width:30%
+}
+.content-image{
+    width: 100%;
+    border-radius: 10%;
+    /* height:300px */
+    transition: transform 1s;
+}
+.content-image:hover{
+    transform: scale(1.1);
+}
+@media only screen and (max-width:2560px) and (min-width:2560px){
+    p{
+        font-size: 2.4em;
+    }
+    .comic{
+        height:500px;
+    }
+    
+}

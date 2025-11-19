@@ -1,0 +1,222 @@
+body {
+    background-image: url(login_bg.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    /*height: 100vh;
+    width:100vw; */
+    /* font-family: 'Asta Sans'; */
+}
+.size{
+    height: 100vh;
+    width:100vw;
+}
+.sign-content {
+    width: 40%;
+    height: 600px;
+    margin: auto;
+    margin-top: 211px;
+    background-color: #F7F1F1;
+    border-radius: 20px;
+    padding: 2%;
+        position: absolute;
+    top: 3%;
+    left: 30%;
+
+}
+.login-content {
+    width: 40%;
+    height: 500px;
+    margin: auto;
+    margin-top: 250px;
+    background-color: #F7F1F1;
+    border-radius: 20px;
+    padding: 2%;
+        position: absolute;
+    top: 3%;
+    left: 30%;
+
+}
+#user-name{
+    margin: 5%;
+    width: 80%;
+    height: 44px;
+    margin-top: 10%;
+    margin-left: 10%;
+    padding-left: 20px;
+    border: none;
+    outline: 1px solid red;
+    font-size: 0.9em;
+}
+#password{
+    margin: 5%;
+    width: 80%;
+    height: 44px;
+    margin-top: 0;
+    padding-left: 20px;
+    border: none;
+    outline: 1px solid red;
+    margin-left: 10%;
+}
+.topic {
+    color: red;
+    margin-left: 124px;
+    display: inline-block;
+    width: auto;
+    top: 25px;
+    left: 0px;
+}
+.user-img{
+    position: relative;
+    top:41.6%;
+    left: 36.2%;
+}
+.password{
+    position: absolute;
+    top: 48.8%;
+    left: 35.9%;
+}
+.forget-password{
+    float: right;
+    cursor: pointer;
+    margin-right: 10%;
+}
+.forget{
+    width: 90%;
+    margin-left:10%;
+}
+.account{
+    margin-left: 10%;
+}
+#submit{
+    width: 50%;
+    margin-left: 23%;
+    background-color: #F7F1F1;
+    height: 50px;
+    color:red;
+    font-size: 1.7em;
+    cursor: pointer;
+    border: 2px solid red;
+    border-radius: 40px;
+}
+a{
+    text-decoration: none;
+    color: red;
+}
+@media only screen and (max-width:2560px) and (min-width:2560px){
+    .login-content{
+        height: 672px;
+    }
+    .topic{
+        margin-left:23%;
+    }
+    #user-name{
+        height: 71px;
+        font-size: 1.9em;
+    }
+    #password{
+        height: 71px;
+        font-size: 1.9em;
+    }
+    .forget{
+        font-size: 1.8em;
+    }
+    .account{
+        font-size: 1.8em;
+    }
+    #check{
+        width:20px;
+        height:20px;
+    }
+    .sign-content{
+        height:900px;
+    }
+    
+}
+@media screen and (max-width:1764px){
+    .topic{
+        font-size:2.5em;
+        /* width:57%; */
+        margin:auto;
+    }
+}
+@media screen and (max-width:1450px){
+    .topic{
+        /* width:59%; */
+        font-size: 2.3em;
+    }
+}
+@media screen and (max-width:1300px){
+    .topic {
+    /* width: 63%; */
+    font-size: 2.1em;
+}
+}
+@media screen and (max-width:1100px){
+    .login-content {
+        width: 46%;
+        height:450px;
+    }
+    .sign-content{
+        height: 500px;
+    }
+}
+    @media screen and (max-width:960px){
+        .topic{
+            /* width:65%; */
+            font-size:1.9em;
+        }
+    }
+
+@media screen and (max-width:960px){
+    .login-content, .sign-content{
+        left: 25%;
+        width: 55%;
+    }
+}
+@media screen and (max-width:718px){
+    .login-content{
+        left: 20%;
+        width: 62%;
+    }
+}
+@media screen and (max-width:600px){
+    .login-content {
+        left: 16%;
+        width: 67%;
+        height:400px;
+    }
+    .sign-content{
+        height:500px;
+    }
+}
+@media screen and (max-width:560px){
+    .login-content , .sign-content{
+        left: 11%;
+        width: 74%;
+    }
+}
+@media screen and (max-width:510px){
+    .login-content, .sign-content{
+        left: 8%;
+        width: 78%;
+    }
+}
+@media screen and (max-width:380px){
+    body{
+        background-size: cover;
+    height: 867px;
+    }
+    .login-content{
+        width: 89%;
+        height: 376px;
+    }
+    .password{
+        top: 47.8%;
+    left: 17.9%;
+    }
+    .user-img{
+        top:40.6%;
+        left:17.2%;
+    }
+}
+ 

@@ -1,0 +1,211 @@
+.detail{
+    width: 80%;
+    height:auto;
+    margin-left:200px;
+    display: flex;
+}
+.book-photo{
+    width: 280px;
+    height:390px;
+    margin-top:100px;
+    transition: transform 2s;
+    box-shadow: 2px 2px 7px gray;
+}
+.book-photo:hover{
+    transform: scale(1.1);
+}
+.names{
+    color:#D3302F;
+    font-size: 2.2em;
+}
+.date{
+    font-size:1.3em;
+}
+.review{
+    margin-top: 100px;
+    margin-left: 167px;
+    width:40%;
+}
+#quantity{
+    width:40px;
+    height:20px;
+    padding-left: 10px;
+}
+.buy{
+    margin-top: 150px;
+    margin-left: 167px;
+    width:300px;
+    height:250px;
+    border:4px solid #E5E5E5;
+    border-radius: 10px;
+}
+.quantity{
+    margin-left: 88px;
+    font-size: 1.5em;
+}
+a{
+    text-decoration: none;
+}
+
+#check{
+    display:none;
+}
+.go-add{
+    display:none;
+}
+.add{
+    background-color:#397D58;
+    margin-top: 35px;
+    border-radius: 60px;
+    text-align: center;
+    padding:14px 81px;
+    color:white;
+    margin-left: 20px;
+    cursor: pointer;
+}
+.buy-now{
+    width: 250px;
+    height:46px;
+    background-color:#C86800;
+    margin-top: 20px;
+    border-radius: 60px;
+    text-align: center;
+    padding-top:16px;
+    color:white;
+    margin-left: 20px;
+    cursor: pointer;
+}
+#check:checked + .add{
+    background-color: #F7F1F1;
+    border:1px solid #397D58;
+    color:#397D58;
+}
+.add::after{
+    content: "Add to Cart";
+}
+#check:checked + .add::after{
+    content:"Go to Cart";
+}
+.about{
+    width:80%;
+    height:auto;
+    margin-top:50px;
+    margin-left:167px;
+    border-bottom: 1px solid grey;
+    border-top:1px solid grey
+}
+.about-us{
+    word-spacing: 5px;
+    font-size: 1.4em;
+    line-height: 35px;
+    margin:20px;
+}
+.book-detail{
+    width:100%;
+    height:auto;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+}
+.book-review{
+    box-shadow:5px 5px 7px gray;
+    width: 240px;
+    height:260px;
+    /* background-image: linear-gradient(to right, rgba(255,0,0,0), rgb(255, 0, 0)); */
+}
+.all-img{
+    box-shadow: 3px 3px 8px gray;
+    height:260px;
+    width:240px;
+    /* margin-left: 25px; */
+    /* margin-top: 5px; */
+    animation: 2s example ease-out;
+  transition:transform 2s infinite;
+}
+.product{
+    color:#D3302F;
+    margin:20px;
+}
+@keyframes example {
+    from {transform:scale(0);}
+    to {transform:scale(1.2);}
+  }
+  #img{
+    position:relative;
+    top:-600px;
+    float:right;
+    /* left:1090px; */
+  }
+  @media screen and (max-width:1620px){
+    .detail{
+        flex-wrap: wrap;
+    }
+    .buy{
+        margin-left: -19px;
+    }
+  }
+  @media screen and (max-width:1490px){
+    .review{
+        width: 34%;
+    }
+  }
+  @media screen and (max-width:1450px){
+    .buy{
+        margin-left: 95px;
+    }
+    .review{
+        margin-left: 55px;
+    }
+  }
+  @media screen and (max-width:1350px){
+    .buy{
+        margin-left: 15px;
+    }
+  }
+@media screen and (max-width:1350px){
+        .review{
+            margin-left:30px;
+            margin-top:140px;
+            /* width:47%; */
+        }
+    }
+@media screen and (max-width:1350px){
+    .book-detail{
+        flex-wrap: wrap;
+    }
+    .book-review{
+        margin-top: 30px;
+    }
+    .detail{
+        margin-left:69px;
+    }
+    .about{
+        margin-left: 69px;
+    }
+}
+@media screen and (max-width:878px){
+    .review{
+        margin-left: 77px;
+        margin-top: 143px;
+        width: 47%;
+    }
+}
+@media screen and (max-width:800px){
+    .review{
+        width: 80%;
+        margin-left: 10px;
+    }
+}
+@media screen and (max-width:380px){
+    .all-img{
+        height: 255px;
+        width: 239px;
+    }
+    .detail{
+        margin-left:39px;
+    }
+    .about-us{
+        font-size: 0.9em;
+        line-height: 21px;
+    }
+}

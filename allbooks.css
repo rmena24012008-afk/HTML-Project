@@ -1,0 +1,339 @@
+.head{
+    color:#D3302F;
+    /* width:940px; */
+    display: inline-block;
+    width: auto;
+    position: relative;
+    top: -411px;
+    left: 175px;
+    font-size: 6em;
+}
+.quote{
+    width:940px;
+    color:black;
+    font-family: 'Fleur De Leah';
+    position: relative;
+    top: -401px;
+    left: 178px;
+    font-size: 3.885em;
+}
+.modify{
+    height: 560px;
+    width: 521px;
+}
+a{
+    transition: transform 1s;
+}
+a:hover{
+    transform: scale(1.1);
+}
+ .allbooks-list{
+        display:grid;
+        grid-template-columns: repeat(4, 1fr);
+        /* grid-template-rows: repeat(8, 1fr); */
+        column-gap: 50px;
+        row-gap: 50px;
+        margin-left:106px;
+        width:400px;
+}
+@media only screen and (max-width:2560px) and (min-width:2560px){
+    .head{
+        font-size: 10em;
+        top: -490px;
+    }
+    .quote{
+        width: 1468px;
+        top: -511px;
+        font-size: 4.8em;
+    }
+    /* .sub-img{
+        margin: -48px 39px;
+    } */
+    .modify{
+        width: 742px;
+        height: 717px;
+        margin: -48px 39px;
+    }
+    .content{
+        width: 448px;
+        height: 702px;
+    }
+    .all-img{
+        height: 456px;=
+        width: 328px;
+    }
+    .details{
+        font-size: 2.1em;
+        width: 455px;
+    }
+    .fees{
+        font-size: 2.1em;
+    }
+    .bg-img{
+        width: 241px;
+    height: 227px;
+    margin: -59px;
+    }
+    .contact{
+        font-size:1.5em;
+    }
+    .contact-details{
+        line-height: 53px;
+    }
+    .brands{
+        width: 80px;
+    height: 80px;
+    }
+    .rating{
+        width: 250px;
+    }
+    .reserved{
+        font-size: 1.5em;
+    }
+}
+@media screen and (max-width:1630px){
+    .allbooks-list{
+        margin-left: 0px;
+    }
+  }
+  @media screen and (max-width:1630px){
+   .modify{
+    width: 450px;
+   }
+  }
+  @media screen and (max-width:1530px){
+    .modify{
+        height:510px;
+    }
+  }
+@media screen and (max-width:1444px){
+    .head{
+    left: 181px;
+    font-size: 7.9em;
+    }
+    .quote{
+        left: 150px;
+    font-size: 2.9em;
+    }
+    .quote {
+        width: 753px;
+    }
+}
+@media screen and (max-width:1770px){
+    .modify{
+        width:400px;
+    }
+}
+@media screen and (max-width:1236px){
+    .head{
+        left: 71px;
+        font-size: 5.9em;
+        top: -293px;
+    }
+    .quote{
+        left: 71px;
+        font-size: 2.7em;
+        top: -290px;
+    }
+    .allbooks-list{
+        display:grid;
+        grid-template-columns: repeat(4, 1fr);
+    }
+    .modify {
+        height: 328px;
+        margin: 19px 39px;
+        width: 337px;
+    }
+}
+@media screen and (max-width:1190px){
+    .allbooks-list{
+        display:grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .books-important{
+        width: 50%;
+    }
+}
+@media screen and (max-width:1020px){
+    .quote {
+        width: 563px;
+    }
+}
+@media screen and (max-width:1000px){
+    .head{
+        left:99px;
+        font-size: 5.9em;
+        /* width: 620px; */
+    }
+    .quote{
+        left: 74px;
+        font-size: 2.7em;
+        width:620px;
+    }
+}
+@media screen and (max-width:990px){
+    .head{
+        left: 90px;
+        font-size: 5.9em;
+    }
+}
+@media screen and (max-width:890px){
+    .allbooks-list{
+        /* display:grid; */
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .quote{
+        width:460px;
+    }
+}
+@media screen and (max-width:800px){
+    .head{
+        left:78px;
+        font-size: 5.9em;
+        /* width: 620px; */
+    }
+    .quote{
+        left: 58px;
+        font-size: 1.9em;
+        width: 523px;
+        top:-388px;
+    }
+}
+@media screen and (max-width:778px){
+    .quote{
+        top:-300px;
+    }
+    .allbooks-lish{
+        margin-left: 50px;
+    }
+    .modify {
+        height: 328px;
+        margin: 19px -20px;
+        width: 291px;
+    }
+    .quote{
+        width: 367px;
+        top: -290px;
+    }
+    .head{
+        font-size: 4.9em;
+    }
+    .sub-img {
+        height: 328px;
+        margin: 19px -20px;
+        width: 216px;
+        position: relative;
+        left: -30px;
+    }
+}
+@media screen and (max-width:700px){
+    .head{
+        left:78px;
+        font-size: 5.9em;
+    }
+    .quote{
+        left: 58px;
+        font-size: 1.9em;
+    }
+}
+@media screen and (max-width:670px){
+.allbooks-list{
+        display:grid;
+        margin-left:9px;
+        
+    }
+}
+@media screen and (max-width:600px){
+    .head{
+        left:58px;
+        font-size: 4.9em;
+    }
+    .quote{
+        left: 58px;
+        font-size: 1.9em;
+        width: 360px;
+        /* top:-388px; */
+    }
+}
+@media screen and (max-width:560px){
+    .allbooks-list{
+        width: 319px;
+    }
+    .head{
+        height: 97px;
+        
+    }
+    .quote {
+        left: 15px;
+        font-size: 1.5em;
+        width: 329px;
+    }
+}
+@media screen and (max-width: 470px){
+.allbooks-list {
+    margin-left: 50px;
+    width: 319px;
+    grid-template-columns: repeat(1, 1fr);
+}
+.bg-img{
+    margin-top:-13px;
+}
+}
+@media screen and (max-width: 470px){
+    .head{
+        /* top:-250px; */
+        font-size:3.9em;
+        top: -249px;
+    }
+}
+@media screen and (max-width: 470px){
+    .allbooks-list {
+    margin-left: 60px;
+    }
+}
+@media screen and (max-width:380px){
+    .allbooks-lish{
+        margin-left: 74px;
+        width: 330px;
+    }
+}
+
+@media screen and (max-width:376px){
+    .book-important{
+        width:79%;
+    }
+}
+@media screen and (max-width:380px){
+    .head{
+        font-size: 2.9em;
+        display: inline-block;
+        top: -388px;
+        left: 125px;
+        /* width:80%; */
+    }
+    .quote{
+        top: -428px;
+        left: 75px;
+        font-size: 1.3em;
+        width:60%;
+    }
+    .books-important{
+        margin: auto;
+        margin-left: 0px;
+        width: 80%;
+    }
+    .allbooks-lish{
+          margin: auto;
+          
+    }
+    .books {
+        height: 458px;
+    }
+    .home-page{
+        height: 500px;
+    }
+    .sub-img{
+        top: 121px;
+        left: -103px;
+    }
+}

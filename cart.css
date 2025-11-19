@@ -1,0 +1,373 @@
+
+.cart-list{
+    width: 80%;
+    height:auto;
+    margin: auto;
+    margin-top: 60px;
+    display :flex;
+}
+.favour-cart{
+    width:100%;
+    height: auto;
+    margin-top: 5%;
+    display: flex;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+    gap: 5%;
+}
+.book-img{
+    width:200px;
+    height:200px;
+}
+.img-contact{
+    font-size: 1.7em;
+    color:grey;
+    line-height: 43px;
+}
+.shipping-cart{
+    font-size: 2.9em;
+    color:red;
+}
+.summary-header{
+    font-size: 2.9em;
+    color:red;
+}
+.summary{
+     font-size: 2.1em;
+    color:grey;
+    line-height: 65px;
+}
+.check-out{
+    width: 250px;
+    margin: auto;
+    height:46px;
+    background-color:red;
+    margin-top: 35px;
+    border-radius: 60px;
+    text-align: center;
+    padding-top:16px;
+    color:white;
+    margin-bottom: 20px;
+
+}
+a{
+    text-decoration: none;
+}
+.buy-details{
+    margin-left: 5%;
+    width: 27%;
+    border: 1px solid grey;
+    padding: 10px;
+    box-shadow: 5px 5px 5px grey;
+}
+.price{
+    margin-left: 5%;
+}
+.discount{
+    margin-left: 15%;
+}
+.platform{
+    margin-left: 5%;
+}
+.fee{
+    margin-left: 5%;
+}
+.list{
+    width:70%;
+}
+.payment{
+    width:50%;
+    margin-top: 10%;
+    /* position: absolute;
+    top:20%;
+    left:62%; */
+}
+.favour-cart:target{
+    display: none;
+}
+.cart-choose{
+    display: flex;
+    gap:10px;
+}
+.quantity{
+    width: 103px;
+    height:auto;
+    padding: 10px;
+    border:1px solid grey;
+    letter-spacing: 10px;
+    border-radius: 23px;
+}
+#delete{
+        width: 24px;
+    height: 31px;
+    padding-top: 2px;
+    cursor: pointer;
+    /* display: none; */
+}
+#order-1:checked ~ .clear-1{
+    opacity: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+    display: none;
+  }
+    #order-1:checked ~ label{
+    opacity: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+    display: none;
+  }
+  #order-1{
+    display:none;
+    user-select: none;
+  }
+  #order-2:checked ~ .clear-2{
+    opacity: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+    display: none;
+  }
+    #order-2:checked ~ label{
+    opacity: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+    display: none;
+  }
+  #order-2{
+    display:none;
+    user-select: none;
+  }
+  #order-3:checked ~ .clear-3{
+    opacity: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+    display: none;
+  }
+    #order-3:checked ~ label{
+    opacity: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+    display: none;
+  }
+  #order-3{
+    display:none;
+    user-select: none;
+  }
+  @media only screen and (max-width:2560px) and (min-width:2560px){
+    .book-img {
+  width: 456px;
+  height: 376px;
+  }
+  .img-contact{
+      font-size: 0.9em;
+      line-height: 56px;
+  }
+  .quantity {
+      width: 171px;
+      color:red;
+  }
+  #delete {
+      width: 48px;
+      height: 68px;
+  }
+  .shipping-cart {
+      font-size: 1.9em;
+  }
+  .summary {
+      font-size: 3.1em;
+      line-height: 93px;
+  }
+  .summary-header{
+  font-size: 4.9em;
+  color:red;
+  }
+  .check-out{
+      height: 69px;
+      padding-top:13px;
+      font-size:1.9em;
+  }
+}
+ @media screeen and (max-width:1848px){
+
+.cart-list{
+    width: 80%;
+    height:auto;
+    margin: auto;
+    margin-top: 60px;
+    display :flex;
+}
+.favour-cart{
+    width:100%;
+    height: auto;
+    margin-top: 5%;
+    display: flex;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+    gap: 5%;
+}
+.book-img{
+    width:200px;
+    height:200px;
+}
+.img-contact{
+    font-size: 1.7em;
+    color:grey;
+    line-height: 43px;
+}
+.shipping-cart{
+    font-size: 2.9em;
+    color:red;
+}
+.summary-header{
+    font-size: 2.9em;
+    color:red;
+}
+.summary{
+     font-size: 2.1em;
+    color:grey;
+    line-height: 65px;
+}
+.check-out{
+    width: 250px;
+    margin: auto;
+    height:46px;
+    background-color:red;
+    margin-top: 35px;
+    border-radius: 60px;
+    text-align: center;
+    padding-top:16px;
+    color:white;
+    margin-bottom: 20px;
+
+}
+a{
+    text-decoration: none;
+}
+.buy-details{
+    margin-left: 5%;
+    width: 27%;
+    border: 1px solid grey;
+    padding: 10px;
+    box-shadow: 5px 5px 5px grey;
+}
+.price{
+    margin-left: 5%;
+}
+.discount{
+    margin-left: 15%;
+}
+.platform{
+    margin-left: 5%;
+}
+.fee{
+    margin-left: 5%;
+}
+.list{
+    width:70%;
+}
+.payment{
+    width:50%;
+    margin-top: 10%;
+    /* position: absolute;
+    top:20%;
+    left:62%; */
+}
+.favour-cart:target{
+    display: none;
+}
+.cart-choose{
+    display: flex;
+    gap:10px;
+}
+.quantity{
+    width: 103px;
+    height:auto;
+    padding: 10px;
+    border:1px solid grey;
+    letter-spacing: 10px;
+    border-radius: 23px;
+}
+#delete{
+        width: 24px;
+    height: 31px;
+    padding-top: 2px;
+    cursor: pointer;
+    /* display: none; */
+}
+#order-1:checked ~ .clear-1{
+    opacity: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+    display: none;
+  }
+    #order-1:checked ~ label{
+    opacity: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+    display: none;
+  }
+  #order-1{
+    display:none;
+    user-select: none;
+  }
+  #order-2:checked ~ .clear-2{
+    opacity: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+    display: none;
+  }
+    #order-2:checked ~ label{
+    opacity: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+    display: none;
+  }
+  #order-2{
+    display:none;
+    user-select: none;
+  }
+  #order-3:checked ~ .clear-3{
+    opacity: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+    display: none;
+  }
+    #order-3:checked ~ label{
+    opacity: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+    display: none;
+  }
+  #order-3{
+    display:none;
+    user-select: none;
+  }
+ }
+  @media screen and (max-width:1440px){
+    .cart-list{
+        flex-wrap: wrap;
+    }
+    .list{
+        width:100%;
+    }
+    .payment{
+        width:100%;
+    }
+  }
+@media screen and (max-width:880px){
+    .img-contact{
+        font-size: 1.5em;
+    }
+    .shipping-cart{
+        font-size:2.7em;
+        
+    }
+    .summary{
+        font-size: 1.9em;
+    }
+   }
+   @media screen and (max-width:700px){
+       .favour-cart{
+        flex-wrap: wrap;
+       }
+       .book-img{
+        margin-left: 20%;
+       }
+   }
